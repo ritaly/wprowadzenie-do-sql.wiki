@@ -11,3 +11,4 @@
 
 ## Opis danych
 Do dzisiejszych zajęć wykorzystamy bazę pracowników i klientów fikcyjnej firmy. Baza zawiera pracowników, działy, produkty, zamówienia oraz klientów.
+![baza na dzisiaj](https://i.ibb.co/XSzmdhK/baza-schemat.png)
