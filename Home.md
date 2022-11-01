@@ -13,4 +13,4 @@
 Do dzisiejszych zajęć wykorzystamy bazę pracowników i klientów fikcyjnej firmy. Baza zawiera pracowników, działy, produkty, zamówienia oraz klientów.
 
 
-![baza na dzisiaj](https://i.ibb.co/XSzmdhK/baza-schemat.png)
+![baza na dzisiaj](https://raw.githubusercontent.com/ritaly/wprowadzenie-do-sql/master/baza-schemat.png)
